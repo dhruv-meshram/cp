@@ -98,8 +98,8 @@ Or start from scratch:
 This repo is private, so first clone it with an account that has access:
 
 ```bash
-gh repo clone dhruv-meshram/chelvaproof
-cd chelvaproof
+gh repo clone dhruv-meshram/cp
+cd cp
 ```
 
 Then pick your platform:
@@ -124,7 +124,7 @@ Then pick your platform:
 mkdir -p ~/.claude/skills && cp -r cp ~/.claude/skills/
 
 # One project only (run from that project's root)
-mkdir -p .claude/skills && cp -r /path/to/chelvaproof/cp .claude/skills/
+mkdir -p .claude/skills && cp -r /path/to/cp/cp .claude/skills/
 ```
 
 Start a new session, then type `/cp`.
@@ -168,7 +168,7 @@ Menu names can vary by plan. If you don't see Skills, look under Plugins.
 mkdir -p ~/.agents/skills && cp -r cp ~/.agents/skills/
 
 # One repo only (run from that repo's root)
-mkdir -p .agents/skills && cp -r /path/to/chelvaproof/cp .agents/skills/
+mkdir -p .agents/skills && cp -r /path/to/cp/cp .agents/skills/
 ```
 
 Codex picks up new skills automatically. Restart it if `cp` doesn't appear.
@@ -182,10 +182,10 @@ Codex picks up new skills automatically. Restart it if `cp` doesn't appear.
 
 ```bash
 # Personal (default user scope)
-gemini skills install /path/to/chelvaproof/cp
+gemini skills install /path/to/cp/cp
 
 # One project only
-gemini skills install /path/to/chelvaproof/cp --scope workspace
+gemini skills install /path/to/cp/cp --scope workspace
 ```
 
 You can also copy the folder to `~/.gemini/skills/` yourself. Then run `/skills reload` and check that it shows up in `/skills list`. Gemini asks you to approve the skill the first time it activates.
