@@ -1,6 +1,6 @@
 ---
 name: cp
-description: Writes a new email or message, or rewrites one the user pastes, using whatever context the user gives. Use when the user types /cp, or asks to write, draft, reply to, polish, or rewrite an email or message.
+description: Writes a new email or message, or rewrites one the user pastes, using the context given. Use when the user types /cp, or asks to write, draft, reply to, polish, or rewrite an email or message.
 ---
 
 # cp: Write or Rewrite Emails and Messages
