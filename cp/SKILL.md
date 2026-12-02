@@ -69,6 +69,7 @@ The reader notices even the smallest mistake. Before output, check each item aga
 - [ ] Grammar, spelling (American), and punctuation are correct.
 - [ ] Every name and title is spelled exactly as the user gave it.
 - [ ] The salutation starts with "Dear" and ends with a comma.
+- [ ] The output is one plain code block, with blank lines between parts and no markdown symbols inside.
 - [ ] Dates, days of the week, and times agree with each other and with the context.
 - [ ] Numbers, amounts, and links match the context exactly.
 - [ ] Any attachment mentioned is one the user said exists, and every attachment the user listed is mentioned.
@@ -95,7 +96,14 @@ Dear <Name as the user gives it>,
 
 For a message: the message only, no subject.
 
-Output only the finished text. No preamble, notes, options, or explanations unless the user asks for them.
+Formatting rules:
+
+- Put the whole output inside one plain code block (three backticks, no language tag) so it copies in one click.
+- Leave one blank line after the subject, after the salutation, between paragraphs, and before the sign-off.
+- Use plain text only inside the block: no markdown symbols such as `**`, `#`, or `>`, which show up as stray characters when pasted into email or chat.
+- Use a simple hyphen list only when listing three or more items.
+
+Output only the code block. No preamble, notes, options, or explanations unless the user asks for them.
 
 ## 6. Example (rewrite)
 

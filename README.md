@@ -30,7 +30,7 @@ Type `/cp`, add your context, and get a message ready to send.
 | 🇺🇸 | **American professional style** | American spelling and a direct, polite tone. No "do the needful," "kindly revert," "prepone," or "PFA." |
 | ✅ | **Zero errors** | Checks grammar, spelling, punctuation, names, dates, numbers, and attachments against your context. |
 | 🚫 | **No invented facts** | If a key detail is missing, it asks first. |
-| 📋 | **Ready to copy** | A subject line (for emails) and the message. Nothing else. |
+| 📋 | **Ready to copy** | One code block with clean spacing and no stray markdown: a subject line (for emails) and the message. Nothing else. |
 
 Built on the open [Agent Skills standard](https://agentskills.io/specification), so one `cp/SKILL.md` works across assistants.
 
