@@ -62,7 +62,22 @@ Open with the recipient's name in the same form the user uses: "Prof. Rao," "Mr.
 **Closing.**
 End with a brief, natural sign-off ("Best," "Thank you," "Best regards,") and the user's name if known. Skip a sign-off for short chat messages.
 
-## 4. Output format
+## 4. Final check (zero errors)
+
+The reader notices even the smallest mistake. Before output, check each item against the user's context:
+
+- [ ] Grammar, spelling (American), and punctuation are correct.
+- [ ] Every name and title is spelled exactly as the user gave it.
+- [ ] Dates, days of the week, and times agree with each other and with the context.
+- [ ] Numbers, amounts, and links match the context exactly.
+- [ ] Any attachment mentioned is one the user said exists, and every attachment the user listed is mentioned.
+- [ ] Nothing is invented: no new facts, promises, or deadlines.
+- [ ] The request is stated once, clearly, near the top.
+- [ ] No Indian-English idioms, filler, or flattery remain.
+
+Fix anything that fails, then output.
+
+## 5. Output format
 
 For an email:
 
@@ -80,3 +95,35 @@ Subject: <specific, under 8 words>
 For a message: the message only, no subject.
 
 Output only the finished text. No preamble, notes, options, or explanations unless the user asks for them.
+
+## 6. Example (rewrite)
+
+**Before** (pasted by the user with `/cp make this better, to Prof. Miller`):
+
+```
+Respected Sir,
+I hope this mail finds you in good health. I am writing to inform that I have
+completed the literature review as discussed. The 2023 survey papers you
+suggested were very helpful. PFA the same. Kindly revert with your valuable
+feedback by Friday. Also can we prepone our meeting to Thursday? Please do
+the needful.
+Regards,
+Priya
+```
+
+**After:**
+
+```
+Subject: Literature review draft and meeting time
+
+Prof. Miller,
+
+I've finished the literature review we discussed and attached it here. Thank
+you for pointing me to the 2023 survey papers; they shaped the whole section.
+
+Could you share your feedback by Friday? Also, would you be open to moving our
+meeting up to Thursday?
+
+Best regards,
+Priya
+```
