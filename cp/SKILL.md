@@ -39,7 +39,7 @@ Thank the reader for something specific they did or will do ("Thank you for revi
 - Make any request clear and easy to act on: what, by when, and how. One request per paragraph.
 
 **Salutation.**
-Open with the recipient's name in the same form the user uses: "Prof. Rao," "Mr. Shah," "Ms. Lee," "Anil ji." Never change or upgrade the form the user chose.
+Always start with "Dear", then the recipient's name in the same form the user uses, then a comma: "Dear Prof. Rao," "Dear Mr. Shah," "Dear Ms. Lee," "Dear Anil ji,". Never drop "Dear", and never change or upgrade the form the user chose.
 
 **Audience: an American professional.**
 - American English spelling (organize, color, program, center).
@@ -84,7 +84,7 @@ For an email:
 ```
 Subject: <specific, under 8 words>
 
-<Salutation>
+Dear <Name as the user gives it>,
 
 <Body>
 
@@ -116,7 +116,7 @@ Priya
 ```
 Subject: Literature review draft and meeting time
 
-Prof. Miller,
+Dear Prof. Miller,
 
 I've finished the literature review we discussed and attached it here. Thank
 you for pointing me to the 2023 survey papers; they shaped the whole section.

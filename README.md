@@ -26,7 +26,7 @@ Type `/cp`, add your context, and get a message ready to send.
 |:-:|---|---|
 | 🙏 | **Warm, sincere thanks** | Thanks the reader for something specific. No flattery, no filler. |
 | 🎯 | **Concise** | The point comes in the first one or two sentences. Paragraphs stay short, and any request is easy to act on. |
-| 👋 | **Right salutation** | Addresses the recipient exactly as you do: Prof. X, Mr. X, Ms. X, X ji. Asks for a name rather than writing "Sir/Madam." |
+| 👋 | **Right salutation** | Opens with "Dear" and the name exactly as you use it: Dear Prof. X, Dear Mr. X, Dear Ms. X, Dear X ji. Asks for a name rather than writing "Sir/Madam." |
 | 🇺🇸 | **American professional style** | American spelling and a direct, polite tone. No "do the needful," "kindly revert," "prepone," or "PFA." |
 | ✅ | **Zero errors** | Checks grammar, spelling, punctuation, names, dates, numbers, and attachments against your context. |
 | 🚫 | **No invented facts** | If a key detail is missing, it asks first. |
@@ -65,7 +65,7 @@ Priya
 Subject: Literature review draft and
 meeting time
 
-Prof. Miller,
+Dear Prof. Miller,
 
 I've finished the literature review we
 discussed and attached it here. Thank
