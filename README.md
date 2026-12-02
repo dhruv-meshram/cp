@@ -95,10 +95,10 @@ Or start from scratch:
 > [!IMPORTANT]
 > Always install the whole `cp/` folder, not just the file inside it. The folder name must stay `cp` to match the skill's `name`.
 
-This repo is private, so first clone it with an account that has access:
+First, clone the repo:
 
 ```bash
-gh repo clone dhruv-meshram/cp
+git clone https://github.com/dhruv-meshram/cp.git
 cd cp
 ```
 
