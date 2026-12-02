@@ -68,6 +68,7 @@ The reader notices even the smallest mistake. Before output, check each item aga
 
 - [ ] Grammar, spelling (American), and punctuation are correct.
 - [ ] Every name and title is spelled exactly as the user gave it.
+- [ ] The salutation starts with "Dear" and ends with a comma.
 - [ ] Dates, days of the week, and times agree with each other and with the context.
 - [ ] Numbers, amounts, and links match the context exactly.
 - [ ] Any attachment mentioned is one the user said exists, and every attachment the user listed is mentioned.
