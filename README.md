@@ -1,41 +1,123 @@
-# chelvaproof
+<div align="center">
 
-## The `cp` skill
+# ✉️ cp
 
-`cp` is an Agent Skill that writes a new email or message, or rewrites one you paste. Type `/cp` followed by whatever context you have: who it's for, what you need, the key facts, or a draft to fix.
+**Clear, warm, error-free emails and messages, from one command.**
 
-Every message it writes:
+Type `/cp`, add your context, and get a message ready to send.
 
-- **Sounds warm and grateful, but sincere.** It thanks the reader for something specific, with no flattery or filler.
-- **Gets to the point.** The point comes in the first one or two sentences, paragraphs stay short, and any request is easy to act on.
-- **Uses the right salutation.** It addresses the recipient exactly as you do (Prof. X, Mr. X, Ms. X, X ji). It asks for a name rather than writing "Sir/Madam."
-- **Reads naturally to an American professional.** It uses American spelling and a direct, polite style, with no Indian-English idioms like "do the needful," "kindly revert," "prepone" or "PFA."
-- **Has zero errors.** It checks grammar, spelling, punctuation, names, dates, numbers and attachments against your context.
-- **Never invents facts.** If a key detail is missing, it asks first.
-- **Is ready to copy.** You get a subject line (for emails) and the message, with no commentary.
+[![Agent Skills](https://img.shields.io/badge/Agent_Skills-standard-2f81f7)](https://agentskills.io/specification)
+![Claude](https://img.shields.io/badge/Claude-supported-d97757)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-supported-10a37f)
+![Codex](https://img.shields.io/badge/Codex-supported-111111)
+![Gemini CLI](https://img.shields.io/badge/Gemini_CLI-supported-4285f4)
 
-The skill follows the open [Agent Skills standard](https://agentskills.io/specification), so the same `cp/SKILL.md` works across assistants.
+[What it does](#what-it-does) · [Example](#example) · [Install](#install) · [Updating](#updating)
 
-### Example
+</div>
+
+---
+
+## What it does
+
+`cp` is an Agent Skill that **writes a new email or message, or rewrites one you paste**. Give it whatever you have: who it's for, what you need, the key facts, or a rough draft.
+
+| | Rule | What that means |
+|:-:|---|---|
+| 🙏 | **Warm, sincere thanks** | Thanks the reader for something specific. No flattery, no filler. |
+| 🎯 | **Concise** | The point comes in the first one or two sentences. Paragraphs stay short, and any request is easy to act on. |
+| 👋 | **Right salutation** | Addresses the recipient exactly as you do: Prof. X, Mr. X, Ms. X, X ji. Asks for a name rather than writing "Sir/Madam." |
+| 🇺🇸 | **American professional style** | American spelling and a direct, polite tone. No "do the needful," "kindly revert," "prepone," or "PFA." |
+| ✅ | **Zero errors** | Checks grammar, spelling, punctuation, names, dates, numbers, and attachments against your context. |
+| 🚫 | **No invented facts** | If a key detail is missing, it asks first. |
+| 📋 | **Ready to copy** | A subject line (for emails) and the message. Nothing else. |
+
+Built on the open [Agent Skills standard](https://agentskills.io/specification), so one `cp/SKILL.md` works across assistants.
+
+## Example
+
+> `/cp make this better, to Prof. Miller`
+
+<table>
+<tr><th>❌ Before</th><th>✅ After</th></tr>
+<tr>
+<td valign="top">
+
+```
+Respected Sir,
+I hope this mail finds you in good
+health. I am writing to inform that I
+have completed the literature review as
+discussed. The 2023 survey papers you
+suggested were very helpful. PFA the
+same. Kindly revert with your valuable
+feedback by Friday. Also can we prepone
+our meeting to Thursday? Please do the
+needful.
+Regards,
+Priya
+```
+
+</td>
+<td valign="top">
+
+```
+Subject: Literature review draft and
+meeting time
+
+Prof. Miller,
+
+I've finished the literature review we
+discussed and attached it here. Thank
+you for pointing me to the 2023 survey
+papers; they shaped the whole section.
+
+Could you share your feedback by Friday?
+Also, would you be open to moving our
+meeting up to Thursday?
+
+Best regards,
+Priya
+```
+
+</td>
+</tr>
+</table>
+
+Or start from scratch:
 
 ```
 /cp to Ms. Lee: thank her for the intro call yesterday, ask for the pricing sheet by Monday
 ```
 
-## Get the files
+## Install
 
-This repo is private, so clone it with an account that has access:
+> [!IMPORTANT]
+> Always install the whole `cp/` folder, not just the file inside it. The folder name must stay `cp` to match the skill's `name`.
+
+This repo is private, so first clone it with an account that has access:
 
 ```bash
 gh repo clone dhruv-meshram/chelvaproof
 cd chelvaproof
 ```
 
-## Install
+Then pick your platform:
 
-Always install the whole `cp/` folder, not just the file inside it. The folder name must stay `cp` to match the skill's `name`.
+| Platform | Method | Where it goes |
+|---|---|---|
+| Claude Code | Copy folder | `~/.claude/skills/` |
+| Claude (web & desktop) | Upload zip | Customize › Skills |
+| ChatGPT | Upload zip | Skills › Create |
+| Codex | Copy folder | `~/.agents/skills/` |
+| Gemini CLI | `gemini skills install` | `~/.gemini/skills/` |
+| Other agents | Copy folder | `~/.agents/skills/` |
+| No skill support | Paste instructions | Custom instructions field |
 
-### Claude Code
+<details>
+<summary><b>Claude Code</b></summary>
+
+<br>
 
 ```bash
 # Personal (all projects)
@@ -47,24 +129,39 @@ mkdir -p .claude/skills && cp -r /path/to/chelvaproof/cp .claude/skills/
 
 Start a new session, then type `/cp`.
 
-### Claude (claude.ai web and desktop apps)
+</details>
+
+<details>
+<summary><b>Claude (claude.ai web and desktop apps)</b></summary>
+
+<br>
 
 1. Zip the folder, keeping `cp/` as the top level: `zip -r cp.zip cp`
-2. In Settings > Capabilities, make sure **Code execution and file creation** is on.
-3. Go to **Customize > Skills**, click **+**, choose **Create skill > Upload a skill**, and upload `cp.zip`.
+2. In **Settings › Capabilities**, make sure **Code execution and file creation** is on.
+3. Go to **Customize › Skills**, click **+**, choose **Create skill › Upload a skill**, and upload `cp.zip`.
 4. Turn the skill on, then type `/cp` in a chat.
 
 On Team and Enterprise plans, an admin may need to enable Skills in Organization settings first.
 
-### ChatGPT
+</details>
+
+<details>
+<summary><b>ChatGPT</b></summary>
+
+<br>
 
 1. Zip the folder: `zip -r cp.zip cp`
-2. Open **Skills**, select **Create > Upload from your computer**, and upload `cp.zip`.
+2. Open **Skills**, select **Create › Upload from your computer**, and upload `cp.zip`.
 3. Once ChatGPT finishes scanning the skill, type `/cp` in a chat.
 
 Menu names can vary by plan. If you don't see Skills, look under Plugins.
 
-### Codex (OpenAI)
+</details>
+
+<details>
+<summary><b>Codex (OpenAI)</b></summary>
+
+<br>
 
 ```bash
 # Personal (all repos)
@@ -76,7 +173,12 @@ mkdir -p .agents/skills && cp -r /path/to/chelvaproof/cp .agents/skills/
 
 Codex picks up new skills automatically. Restart it if `cp` doesn't appear.
 
-### Gemini CLI
+</details>
+
+<details>
+<summary><b>Gemini CLI</b></summary>
+
+<br>
 
 ```bash
 # Personal (default user scope)
@@ -88,7 +190,12 @@ gemini skills install /path/to/chelvaproof/cp --scope workspace
 
 You can also copy the folder to `~/.gemini/skills/` yourself. Then run `/skills reload` and check that it shows up in `/skills list`. Gemini asks you to approve the skill the first time it activates.
 
-### Other agents
+</details>
+
+<details>
+<summary><b>Other agents</b></summary>
+
+<br>
 
 Many tools that support Agent Skills read from `~/.agents/skills/` (personal) or `.agents/skills/` (per project):
 
@@ -98,13 +205,20 @@ mkdir -p ~/.agents/skills && cp -r cp ~/.agents/skills/
 
 Check your tool's documentation for its skills folder.
 
-### Assistants without skill support
+</details>
+
+<details>
+<summary><b>Assistants without skill support</b></summary>
+
+<br>
 
 For apps that only offer custom instructions, such as a Gemini Gem, a ChatGPT custom GPT, or a project's instructions:
 
 1. Copy everything in `cp/SKILL.md` below the `---` frontmatter block.
 2. Paste it into the instructions field.
 3. Start your messages with `/cp` as usual.
+
+</details>
 
 ## Updating
 
@@ -113,3 +227,9 @@ Pull the latest changes, then repeat the install step for your platform. For app
 ```bash
 git pull
 ```
+
+---
+
+<div align="center">
+<sub>Made for messages that get read, understood, and answered.</sub>
+</div>
